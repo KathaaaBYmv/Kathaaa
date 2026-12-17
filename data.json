@@ -3,7 +3,7 @@
  "contact": {
   "label": "Message us to order",
   "messenger": "",
-  "phone": ""
+  "phone": "09918924139"
  },
  "socials": {
   "facebook": "https://www.facebook.com/profile.php?id=61594339454887",
@@ -23,5 +23,12 @@
   }
  ],
  "prices": [],
- "gallery": []
+ "gallery": [
+  {
+   "id": "mxrqo7kd5xr8",
+   "title": "❔",
+   "img": "img/mxrqo7kd5xr8.jpg",
+   "date": "2026-12-17"
+  }
+ ]
 }
