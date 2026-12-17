@@ -10,7 +10,18 @@
   "tiktok": "",
   "instagram": ""
  },
- "products": [],
+ "products": [
+  {
+   "id": "mxrqjz8lweii",
+   "name": "Mirror Fuzzy Keychain 🪞",
+   "price": "35",
+   "stock": 12,
+   "category": "KEYCHAIN",
+   "isNew": false,
+   "desc": "Available for customization!\nChoose your own design and color.",
+   "img": "img/mxrqjz8lweii.jpg"
+  }
+ ],
  "prices": [],
  "gallery": []
 }
