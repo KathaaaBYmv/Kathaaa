@@ -17,9 +17,12 @@
    "price": "35",
    "stock": 12,
    "category": "KEYCHAIN",
-   "isNew": false,
+   "isNew": true,
    "desc": "Available for customization!\nChoose your own design and color.",
-   "img": "img/mxrqjz8lweii.jpg"
+   "img": "img/mxrqjz8lweii.jpg",
+   "oldPrice": "",
+   "options": "Blue, Pink, White, Green, Red, Purple, Red(pink), Purple(pink)",
+   "bestSeller": false
   }
  ],
  "prices": [
