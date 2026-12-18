@@ -33,5 +33,42 @@
    "note": "message us to order LOC: PINAMUNGAJAN"
   }
  ],
- "gallery": []
+ "gallery": [
+  {
+   "id": "mxseyiwqgyxa",
+   "title": "Teacher’s Day is coming!",
+   "img": "img/mxseyiwqgyxa.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "mxseyixafc4h",
+   "title": "Teacher’s Day is coming!",
+   "img": "img/mxseyixafc4h.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "mxseyiylembt",
+   "title": "Teacher’s Day is coming!",
+   "img": "img/mxseyiylembt.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "mxseyj0123yo",
+   "title": "Teacher’s Day is coming!",
+   "img": "img/mxseyj0123yo.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "mxseyj1lfre7",
+   "title": "Teacher’s Day is coming!",
+   "img": "img/mxseyj1lfre7.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "mxseyj2uajhw",
+   "title": "Teacher’s Day is coming!",
+   "img": "img/mxseyj2uajhw.jpg",
+   "date": "2026-12-18"
+  }
+ ]
 }
